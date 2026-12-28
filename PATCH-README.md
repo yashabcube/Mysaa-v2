@@ -15,4 +15,5 @@ What this patch contains (phone and tablet only, up to 900px; desktop unchanged)
 - Second section: 3D bottle spins first (smaller), then the content comes in with a gap above it; background pattern at 70%.
 - Journey section: smaller globe.
 - Hamburger menu: Shop and About accordions with circled "+", Shop sub-links with count and description, link list with one divider, currency selector and footer text pinned at the bottom on a dark background.
+- Benefits section: the four points sit in a 2x2 grid with each row starting at the same height.
 - Science page (#/science).

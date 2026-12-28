@@ -4687,6 +4687,12 @@ body:has(#hdr .dd:hover) #hdr::before,body:has(#hdr .dd:focus-within) #hdr::befo
  #pg .ro .ovl,#pg .ro .ovr{transition:opacity .5s}
  #pg .ro.sp .ovl,#pg .ro.sp .ovr{opacity:0!important;pointer-events:none}
  #pg .ro .ovl,#pg .ro .ovr{top:calc(50vh + 30px)!important}
+ #pg .rb .rpin{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;column-gap:12px;row-gap:14px;align-content:end;align-items:start;padding:0 16px 84px}
+ #pg .rb .rbp.l,#pg .rb .rbp.r{display:contents}
+ #pg .rb .rbp.l .bp:nth-child(1){grid-area:1/1}
+ #pg .rb .rbp.l .bp:nth-child(2){grid-area:2/1}
+ #pg .rb .rbp.r .bp:nth-child(1){grid-area:1/2}
+ #pg .rb .rbp.r .bp:nth-child(2){grid-area:2/2}
  #pg .pst .wr,#pg .prt .wr{grid-template-columns:1fr}
  #pg .prt .sk{position:relative;top:0}#pg .rim{aspect-ratio:1/1}
  #pg .hi .hd{grid-template-columns:1fr}#pg .hi .hd h2{max-width:none}
