@@ -457,6 +457,50 @@ body.srch #hdr::before{opacity:1!important;background:#FBF8F3!important;border-b
 @media(max-width:860px){#pg .sx-s1 .sx-wrap,#pg .sx-two{grid-template-columns:1fr}#pg .sx-strip{grid-template-columns:1fr 1fr}#pg .sx-strip img:first-child{grid-column:1/3}}
 @media(max-width:520px){#pg .sx-cards{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){#pg .sx-split .sxw>span{transform:none;transition:none}#pg .sx-list li{animation:none;opacity:1;transform:none}}
+
+#mnav li.acc>button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-family:var(--serif);font-weight:350;font-size:clamp(34px,10vw,52px);line-height:1;padding:18px 0;transform:translateY(100%);transition:transform .7s cubic-bezier(.2,.7,.1,1);color:inherit;-webkit-tap-highlight-color:transparent}
+body.menu-open #mnav li.acc>button{transform:none}
+#mnav li.acc>button:focus-visible{outline:2px solid var(--swarn-deep);outline-offset:2px}
+#mnav li.acc .r{display:flex;align-items:center;gap:16px}
+#mnav li.acc small{font-family:Aileron,system-ui,sans-serif;font-size:10px;letter-spacing:.3em;color:var(--swarn-deep)}
+#mnav .pm{position:relative;width:14px;height:14px;display:block}
+#mnav .pm i{position:absolute;left:0;top:6.5px;width:14px;height:1px;background:currentColor;transition:transform .4s cubic-bezier(.2,.7,.1,1)}
+#mnav .pm i+i{transform:rotate(90deg)}
+#mnav li.acc.open .pm i+i{transform:rotate(0)}
+#mnav li.acc .sub{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.7,.1,1)}
+#mnav li.acc.open .sub{grid-template-rows:1fr}
+#mnav li.acc .subin{overflow:hidden;min-height:0;display:flex;flex-direction:column;padding:0 0 0 2px}
+#mnav li.acc.open .subin{padding-bottom:16px}
+#mnav li .sub a{display:block;transform:none;transition:color .25s,padding-left .3s;font-family:var(--serif);font-weight:350;font-size:clamp(20px,5.6vw,26px);line-height:1.2;padding:11px 0 11px 14px;border-left:1px solid rgba(34,19,27,.16);color:rgba(34,19,27,.78)}
+#mnav li .sub a:active,#mnav li .sub a:hover{color:var(--ink);padding-left:20px}
+@media(prefers-reduced-motion:reduce){#mnav li.acc .sub,#mnav .pm i{transition:none}}
+
+#mnav .curm{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0;padding:0 0 14px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:rgba(244,239,230,.7)}
+#mnav .curm label{position:relative;display:inline-flex;align-items:center;gap:10px;min-width:104px;border:1px solid rgba(244,239,230,.4);padding:0 14px;height:40px;color:#F4EFE6}
+#mnav .curm select{appearance:none;-webkit-appearance:none;background:none;border:0;outline:0;font:inherit;letter-spacing:.2em;color:inherit;cursor:pointer;flex:1;min-width:0;height:100%;padding:0 18px 0 0}
+#mnav .curm label svg{position:absolute;right:14px;pointer-events:none}
+#mnav .curm label:focus-within{outline:2px solid #E3C27A;outline-offset:2px}
+#mnav .curm select option{color:#22131B}
+#mnav{padding-bottom:0!important}
+#mnav div.mx{display:flex;flex-direction:column;flex-wrap:nowrap;gap:0;margin:40px 0 28px}
+#mnav div.mx a{display:block;padding:13px 0;border-bottom:1px solid rgba(34,19,27,.1);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(34,19,27,.72)}
+#mnav div.mx a:first-child{border-top:0;padding-top:0}
+#mnav .mbot{position:sticky;bottom:0;z-index:2;margin:auto calc(var(--pad)*-1) 0;padding:18px var(--pad) calc(18px + env(safe-area-inset-bottom));background:#22131B;color:#F4EFE6}
+#mnav .mbot .mf{margin:0;font-size:12px;line-height:1.6;color:rgba(244,239,230,.68)}
+#mnav .pm{margin-left:0}
+#mnav li.acc .r{gap:14px}
+@media(max-width:900px){#hdr nav.r label.cur{display:none!important}}
+@media(min-width:901px){#mnav .curm{display:none}}
+#mnav .mx a,#mnav .mf{overflow-wrap:anywhere}
+
+#mnav .pm{width:28px;height:28px;box-sizing:border-box;border:1px solid rgba(34,19,27,.38);border-radius:50%;transition:border-color .3s}
+#mnav .pm i{left:50%;top:50%;width:10px;margin:-.5px 0 0 -5px}
+#mnav li.acc.open .pm{border-color:var(--swarn-deep)}
+#mnav li .sub a.sc{display:grid;grid-template-columns:1fr auto;column-gap:14px;align-items:baseline;padding:14px 0 14px 14px}
+#mnav li .sub a.sc b{font:350 clamp(20px,5.6vw,26px)/1.2 var(--serif);color:var(--ink,#22131B)}
+#mnav li .sub a.sc em{font-style:normal;font-family:Aileron,system-ui,sans-serif;font-size:10px;letter-spacing:.24em;color:var(--swarn-deep)}
+#mnav li .sub a.sc span{grid-column:1/-1;margin-top:5px;font-family:Aileron,system-ui,sans-serif;font-size:12.5px;line-height:1.5;letter-spacing:.01em;color:rgba(34,19,27,.6)}
+#mnav li .sub a.sc:hover,#mnav li .sub a.sc:active{padding-left:20px}
 </style>
 <script>
 /* deep links: open a product/page URL directly and skip the home intro, with a branded loader painted before app.js parses */
@@ -533,7 +577,7 @@ addEventListener("load",function(){(window.requestIdleCallback||function(f){setT
   <span id="brand-slot"></span>
   <nav class="r caps"><label class="cur"><span id="curLabel">AUD</span><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 4l3 3 3-3"/></svg><select id="currency" aria-label="Currency"><option>AUD</option><option>NZD</option><option>USD</option><option>GBP</option><option>EUR</option></select></label><button type="button" id="srchBtn" class="srchb" aria-label="Search" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button><a>Bag (0)</a></nav>
 </header>
-<nav id="mnav" aria-label="Menu" data-lenis-prevent><ul><li><a href="#" data-home>Home<small>00</small></a></li><li><a href="#/shop">Shop<small>01</small></a></li><li><a href="#/rituals">Rituals<small>02</small></a></li><li><a href="#/story">Our story<small>03</small></a></li><li><a href="#/journal">Journal<small>04</small></a></li><li><a href="#/contact">Contact<small>05</small></a></li></ul><div class="mx"><a href="#/shop">Shop all</a><a href="#/rituals">Ritual guide</a><a href="#/sustainability">Sustainability</a><a href="#/ingredients">Ingredients</a><a href="#/science">Science</a><a href="#/ingredients-promise">Promise</a><a href="#/shipping">Shipping &amp; returns</a><a href="#/privacy">Privacy</a><a href="#/terms">Terms</a></div><p class="mf">Himalayan organic skincare. Free shipping over $150 AUD.<br>Ships from Australia.</p></nav>
+<nav id="mnav" aria-label="Menu" data-lenis-prevent><ul><li><a href="#" data-home>Home<small>00</small></a></li><li class="acc"><button type="button" aria-expanded="false" aria-controls="msub1">Shop<span class="r"><span class="pm" aria-hidden="true"><i></i><i></i></span><small>01</small></span></button><div class="sub" id="msub1"><div class="subin"><a href="#/shop">Shop all</a><a class="sc" href="#/shop/serums"><b>Serums &amp; oils</b><em>5</em><span>Slow-infused saffron, gold and kumkumadi</span></a><a class="sc" href="#/shop/cleanse"><b>Cleanse &amp; tone</b><em>4</em><span>The first steps of the ritual</span></a><a class="sc" href="#/shop/moisturise"><b>Moisturise</b><em>2</em><span>Daily cr&egrave;mes for the face</span></a><a class="sc" href="#/shop/masks"><b>Masks</b><em>2</em><span>The weekly reset</span></a><a class="sc" href="#/shop/body"><b>Body &amp; lips</b><em>3</em><span>Small comforts, kept close</span></a></div></div></li><li><a href="#/rituals">Rituals<small>02</small></a></li><li class="acc"><button type="button" aria-expanded="false" aria-controls="msub2">About<span class="r"><span class="pm" aria-hidden="true"><i></i><i></i></span><small>03</small></span></button><div class="sub" id="msub2"><div class="subin"><a href="#/story">Our story</a><a href="#/sustainability">Sustainability</a><a href="#/ingredients">Ingredients glossary</a><a href="#/science">Science</a><a href="#/ingredients-promise">Ingredients promise</a></div></div></li><li><a href="#/journal">Journal<small>04</small></a></li><li><a href="#/contact">Contact<small>05</small></a></li></ul><div class="mx"><a href="#/shop">Shop all</a><a href="#/rituals">Ritual guide</a><a href="#/sustainability">Sustainability</a><a href="#/ingredients">Ingredients</a><a href="#/science">Science</a><a href="#/ingredients-promise">Promise</a><a href="#/shipping">Shipping &amp; returns</a><a href="#/privacy">Privacy</a><a href="#/terms">Terms</a></div><div class="mbot"><div class="curm"><span id="curmL">Currency</span><label><select id="currencyM" aria-labelledby="curmL"><option>AUD</option><option>NZD</option><option>USD</option><option>GBP</option><option>EUR</option></select><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" aria-hidden="true"><path d="M2 4l3 3 3-3"/></svg></label></div><p class="mf">Himalayan organic skincare. Free shipping over $150 AUD.<br>Ships from Australia.</p></div></nav>
 <button id="skip" class="caps">Skip intro</button>
 
 <canvas id="gl"></canvas><canvas id="fx"></canvas>
@@ -616,12 +660,12 @@ new MutationObserver(function(ms){
 }).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
 function apply(){
  var l=document.getElementById('curLabel'),s=document.getElementById('currency');
- if(l)l.textContent=cur;if(s)s.value=cur;
+ if(l)l.textContent=cur;if(s)s.value=cur;var m2=document.getElementById('currencyM');if(m2)m2.value=cur;
  walk(document.body);
  document.documentElement.setAttribute('data-cur',cur);
 }
 document.addEventListener('change',function(e){
- if(e.target&&e.target.id==='currency'){cur=e.target.value;try{localStorage.setItem('mysaa-cur',cur)}catch(x){}apply()}
+ if(e.target&&(e.target.id==='currency'||e.target.id==='currencyM')){cur=e.target.value;try{localStorage.setItem('mysaa-cur',cur)}catch(x){}apply()}
 });
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
 window.__setCur=function(c){if(R[c]){cur=c;apply()}};
@@ -829,5 +873,17 @@ var r0=pg.querySelector('.sx');if(r0)init(r0);
 var p0=document.getElementById('pg');if(p0)start(p0);else{var iv=setInterval(function(){var p=document.getElementById('pg');if(p){clearInterval(iv);start(p)}},150)}
 })();
 </script>
+<script>
+(function(){var nav=document.getElementById('mnav');if(!nav)return;
+function setOpen(li,on){li.classList.toggle('open',on);var b=li.querySelector('button');if(b)b.setAttribute('aria-expanded',on?'true':'false')}
+nav.addEventListener('click',function(e){var b=e.target.closest('li.acc>button');if(!b)return;var li=b.parentNode,on=!li.classList.contains('open');nav.querySelectorAll('li.acc').forEach(function(x){setOpen(x,false)});setOpen(li,on)});
+new MutationObserver(function(){if(!document.body.classList.contains('menu-open'))setTimeout(function(){nav.querySelectorAll('li.acc').forEach(function(x){setOpen(x,false)})},500)}).observe(document.body,{attributes:true,attributeFilter:['class']});
+})();
+</script>
+<script>(function(){
+function upd(t){var i=Math.round(t.scrollLeft/(t.clientWidth||1));t.parentNode.querySelectorAll('.cdots button').forEach(function(b,k){b.classList.toggle('on',k===i)})}
+document.addEventListener('scroll',function(e){var t=e.target;if(t&&t.classList&&t.classList.contains('cartrack'))upd(t)},true);
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.car .cdots button');if(!b)return;var t=b.closest('.car').querySelector('.cartrack'),k=[].indexOf.call(b.parentNode.children,b);t.scrollTo({left:k*t.clientWidth,behavior:'smooth'})});
+})();</script>
 </body>
 </html>
